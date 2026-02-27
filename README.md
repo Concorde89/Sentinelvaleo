@@ -1,22 +1,8 @@
 # AutoIncentive + Sentinel Integration
 
-<p align="center">
-  <img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/68fdfe82a5012368ff3c6408/1ad81a7a9_xlogo.jpg" width="80" alt="AutoIncentive" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <strong>+</strong>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://sentinel.valeocash.com/sentinel_logo.png" width="80" alt="Sentinel" />
-</p>
+**Enterprise-grade x402 payments with audit, compliance, and budget controls.**
 
-<p align="center">
-  <strong>Enterprise-grade x402 payments with audit, compliance, and budget controls.</strong>
-</p>
-
-<p align="center">
-  <a href="https://autoincentive.online">AutoIncentive</a> •
-  <a href="https://sentinel.valeocash.com">Sentinel</a> •
-  <a href="https://github.com/coinbase/x402">x402 Protocol</a>
-</p>
+[AutoIncentive](https://autoincentive.online) • [Sentinel](https://sentinel.valeocash.com) • [x402 Protocol](https://github.com/coinbase/x402)
 
 ---
 
